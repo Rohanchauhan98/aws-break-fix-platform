@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 730" width="1220" height="730" font-family="'Segoe UI', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
-  <title>AWS Break-Fix Platform architecture</title>
+  <title>AWS Incident Response Platform Architecture </title>
   <desc>Internet traffic reaches an Application Load Balancer in public subnets, which forwards to an Auto Scaling group of EC2 instances in two availability zones. Instances use an IAM role to reach S3 and a database in a private subnet. CloudTrail and CloudWatch watch the stack.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
