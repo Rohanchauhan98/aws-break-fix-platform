@@ -11,7 +11,7 @@
   <rect x="0" y="0" width="1220" height="730" rx="16" fill="#0b1220"/>
 
   <!-- title -->
-  <text x="40" y="52" font-size="26" font-weight="700" fill="#f1f5f9">AWS Break-Fix Platform</text>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#f1f5f9">AWS Incident Response Platform </text>
   <text x="40" y="78" font-size="14" fill="#94a3b8">Multi-AZ web stack in ap-southeast-2 (Sydney)</text>
 
   <!-- internet users -->
