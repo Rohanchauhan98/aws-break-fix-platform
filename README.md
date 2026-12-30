@@ -1,4 +1,4 @@
-# AWS-break-fix-platform
+# AWS Incident Response Platform
 
 A multi-AZ web platform on AWS that I built, secured, **broke on purpose, and
 repaired**. Every failure has a post-incident report with the evidence, root cause,
