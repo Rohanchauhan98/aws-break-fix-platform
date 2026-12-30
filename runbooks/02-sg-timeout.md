@@ -51,18 +51,18 @@ Added an inbound rule: HTTP, TCP 80, source 0.0.0.0/0. The page loaded immediate
 ## Evidence
 **Baseline**
 
-![Baseline working](../screenshots/02-baseline-ok.png.png)
+![Baseline working](../screenshots/02-baseline-ok.png)
 
 **Failure and investigation**
 
-![Timeout](../screenshots/02-timeout.png.png)
-![Status checks 3/3](../screenshots/02-status-checks.png.png)
-![cloud-init log](../screenshots/02-cloud-init-log.png.png)
-![Route table](../screenshots/02-route-table.png.png)
-![Network ACL](../screenshots/02-nacl.png.png)
-![Security group without port 80](../screenshots/02-sg-no-port80.png.png)
-![CloudTrail RevokeSecurityGroupIngress](../screenshots/02-cloudtrail-revoke.png.png)
+![Timeout](../screenshots/02-timeout.png)
+![Status checks 3/3](../screenshots/02-status-checks.png)
+![cloud-init log](../screenshots/02-cloud-init-log.png)
+![Route table](../screenshots/02-route-table.png)
+![Network ACL](../screenshots/02-nacl.png)
+![Security group without port 80](../screenshots/02-sg-no-port80.png)
+![CloudTrail RevokeSecurityGroupIngress](../screenshots/02-cloudtrail-revoke.png)
 
 **Recovery**
 
-![Page working again](../screenshots/02-fixed-ok.png.png)
+![Page working again](../screenshots/02-fixed-ok.png)

@@ -49,11 +49,11 @@ session). CloudTrail shows DeleteBucketPolicy by root with no error code.
 
 **Failure**
 
-![Console error listing objects](../screenshots/01-list-objects-error.png.png)
-![CloudTrail: PutBucketPolicy](../screenshots/01-cloudtrail-putbucketpolicy.png.png)
-![Amazon Q diagnosis](../screenshots/01-amazon-q-diagnosis.png.png)
+![Console error listing objects](../screenshots/01-list-objects-error.png)
+![CloudTrail: PutBucketPolicy](../screenshots/01-cloudtrail-putbucketpolicy.png)
+![Amazon Q diagnosis](../screenshots/01-amazon-q-diagnosis.png)
 
 **Recovery**
 
 ![CloudTrail: DeleteBucketPolicy by root](../screenshots/01-cloudtrail-deletebucketpolicy.png)
-![Bucket restored, hello.txt listed](../screenshots/01-bucket-restored.png.png)
+![Bucket restored, hello.txt listed](../screenshots/01-bucket-restored.png)
