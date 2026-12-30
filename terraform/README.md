@@ -1,6 +1,6 @@
 # Terraform
 
-Rebuilds the break-fix platform in ap-southeast-2: VPC, public and private subnets,
+Rebuilds the AWS Incident Response Platform in ap-southeast-2: VPC, public and private subnets,
 internet gateway, security group chain, S3 bucket, least-privilege IAM role, and
 (optional) an ALB with a 2-instance Auto Scaling group.
 
